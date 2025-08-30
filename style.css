@@ -1,0 +1,101 @@
+/* Bg color -> #1a1d2f */
+/* Green color -> #74b924 */
+
+.bannerSection {
+  background-color: #1a1d2f;
+}
+
+.greenText {
+  color: #74b924;
+}
+
+.logo {
+  width: 180px;
+}
+
+.formRounded {
+  border-top-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 10px 10px #5c5c5c;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.custom-shape-divider-bottom {
+  position: relative;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  margin-top: -155px;
+}
+
+.custom-shape-divider-bottom svg {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 200px;
+}
+
+.custom-shape-divider-bottom path {
+  fill: #74b924;
+}
+
+.roundedImg {
+  width: 350px;
+  border-top-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 10px 10px #74b924;
+}
+
+.roundedBorders {
+  border-top-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.bse {
+  position: absolute;
+  right: 655px;
+  bottom: 326px;
+}
+
+.bse > img {
+  width: 185px;
+  height: 50px;
+}
+
+.workshopCard {
+  margin-top: 0px;
+}
+.error {
+  font-size: 14px;
+  color: red;
+}
+.statusOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #fff;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+  background-color: rgba(0, 0, 0, 0.2);
+  font-size: 30px;
+  line-height: 1.05;
+  pointer-events: none;
+  border-top-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+@media (min-width: 1400px) {
+  .workshopCard {
+    margin-top: -94px;
+  }
+}
+@media (max-width: 575.98px) {
+  .statusOverlay {
+    font-size: 22px;
+  }
+}
